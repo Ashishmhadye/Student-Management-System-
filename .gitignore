@@ -1,0 +1,12 @@
+
+# Java compiled files
+*.class
+
+# VS Code settings
+.vscode/
+
+# Environment files
+.env
+
+# Logs
+*.log
